@@ -16,7 +16,7 @@ function ENT:Initialize()
     local ply = self:GetPillUser()
 
     if not self.formTable or not IsValid(ply) then
-        self:Remove()
+        if SERVER then self:Remove() end
 
         return
     end
