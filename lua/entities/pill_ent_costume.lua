@@ -615,8 +615,18 @@ function ENT:Think()
                 local charge = self.formTable.charge
                 local angs = ply:EyeAngles()
                 self:PillAnimTick("charge_loop")
-                local hit_ent = ply:TraceHullAttack(ply:EyePos(), ply:EyePos() + angs:Forward() * 100,
-                    Vector(-20, -20, -20), Vector(20, 20, 20), charge.dmg, DMG_CRUSH, 1, true)
+
+                local hit_ent
+                if SherlockHNS and SherlockHNS.FindVictim then
+                    -- Sherlock HnS: alvo validado por CanTarget e morte pela Kill API
+                    local victim = SherlockHNS.FindVictim(ply, ply:EyePos() + angs:Forward() * 60, 60)
+                    if IsValid(victim) and SherlockHNS.Kill(victim, ply, { reason = "charge", inflictor = self }) then
+                        hit_ent = victim
+                    end
+                else
+                    hit_ent = ply:TraceHullAttack(ply:EyePos(), ply:EyePos() + angs:Forward() * 100,
+                        Vector(-20, -20, -20), Vector(20, 20, 20), charge.dmg, DMG_CRUSH, 1, true)
+                end
 
                 if IsValid(hit_ent) then
                     self:PillAnim("charge_hit", true)
