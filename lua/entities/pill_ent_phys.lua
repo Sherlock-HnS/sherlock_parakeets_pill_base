@@ -416,6 +416,14 @@ else
             self:PillLoopStop("attack2")
         end
 
+        -- Sherlock HnS: não há colisão entre players e pills, então o contato
+        -- mortal é feito por área (Kill API). Só killers, a cada 0,05 s.
+        if self.formTable.hnsContactKill and SherlockHNS and SherlockHNS.KillTouching
+            and ply:Team() == TEAM_KILLERS and (self.nextContactKill or 0) <= CurTime() then
+            self.nextContactKill = CurTime() + 0.05
+            SherlockHNS.KillTouching(ply, self, { reason = "contact", inflictor = self })
+        end
+
         self:NextThink(CurTime())
 
         return true
