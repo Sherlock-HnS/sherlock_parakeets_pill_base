@@ -1,0 +1,19 @@
+# Arquivos de sistema e editores
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*~
+
+# Artefatos de empacotamento e segredos
+.workshop/
+*.gma
+*.zip
+.env
+.env.*
+!.env.example
+steamcmd/
