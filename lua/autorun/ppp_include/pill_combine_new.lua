@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("ccamera", {
     printName = "Combine Camera",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/combine_camera/combine_camera.mdl",
@@ -66,6 +67,7 @@ pk_pills.register("ccamera", {
 
 pk_pills.register("cturret_ceiling", {
     printName = "Combine Ceiling Turret",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     parent = "ccamera",
     model = "models/combine_turrets/ceiling_turret.mdl",
     aim = {
@@ -87,6 +89,7 @@ pk_pills.register("cturret_ceiling", {
 
 pk_pills.register("ccrawler", {
     printName = "Combine Flea Drone",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "ply",
     model = "models/combine_turrets/ground_turret.mdl",
@@ -153,6 +156,7 @@ pk_pills.register("ccrawler", {
 --[[
 pk_pills.register("bmturret",{
 	printName="Mini Turret",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	type="phys",
 	model="models/turret/miniturret.mdl",
 	boxPhysics={Vector(-20,-20,-20),Vector(20,20,20)},
@@ -202,6 +206,7 @@ pk_pills.register("bmturret",{
 
 pk_pills.register("bmturret2",{
 	printName="Gatling Turret",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	parent="bmturret",
 	type="phys",
 	model="models/turret/turret.mdl",

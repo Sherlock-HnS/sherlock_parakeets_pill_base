@@ -4,6 +4,7 @@ AddCSLuaFile()
 --Formatted and edited by Parakeet
 pk_pills.register("professional", {
     printName = "Lab Gamer",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     default_rp_cost = 1337666420,
     model = "models/player/hostage/hostage_04.mdl",
@@ -42,6 +43,7 @@ pk_pills.register("professional", {
 
 pk_pills.register("pubbie", {
     printName = "Pub Scrub",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     default_rp_cost = 8008135,
     options = function()
@@ -120,6 +122,7 @@ pk_pills.register("pubbie", {
 
 pk_pills.register("casual", {
     printName = "Casual",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     default_rp_cost = 1234567,
     options = function()

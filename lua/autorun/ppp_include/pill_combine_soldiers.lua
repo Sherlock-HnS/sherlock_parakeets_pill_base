@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("csoldier", {
     printName = "Combine Soldier",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/Combine_Soldier.mdl",
     default_rp_cost = 5000,
@@ -178,6 +179,7 @@ pk_pills.register("csoldier", {
 
 pk_pills.register("csoldier_shotgunner", {
     parent = "csoldier",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Combine Shotgunner",
     skin = 1,
     loadout = {"weapon_shotgun"},
@@ -190,6 +192,7 @@ pk_pills.register("csoldier_shotgunner", {
 --[[)
 pk_pills.register("csoldier_guard",{
 	parent="csoldier",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	printName="Prison Soldier",
 	model="models/Combine_Soldier_PrisonGuard.mdl",
 	options=false
@@ -197,11 +200,13 @@ pk_pills.register("csoldier_guard",{
 
 pk_pills.register("csoldier_guard_shotgunner",{
 	parent="csoldier_shotgunner",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	printName="Prison Shotgunner",
 	model="models/Combine_Soldier_PrisonGuard.mdl"
 })]]
 pk_pills.register("csoldier_elite", {
     parent = "csoldier",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Combine Elite",
     model = "models/Combine_Super_Soldier.mdl",
     default_rp_cost = 6000,
@@ -214,6 +219,7 @@ pk_pills.register("csoldier_elite", {
 
 pk_pills.register("csoldier_police", {
     parent = "csoldier",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Metrocop",
     model = "models/Police.mdl",
     options = false,

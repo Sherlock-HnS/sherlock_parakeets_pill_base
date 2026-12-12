@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("bird_crow", {
     printName = "Crow",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/crow.mdl",
@@ -89,6 +90,7 @@ pk_pills.register("bird_crow", {
 
 pk_pills.register("bird_pigeon", {
     parent = "bird_crow",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Pigeon",
     model = "models/pigeon.mdl",
     sounds = {
@@ -98,6 +100,7 @@ pk_pills.register("bird_pigeon", {
 
 pk_pills.register("bird_seagull", {
     parent = "bird_crow",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Seagull",
     model = "models/seagull.mdl",
     sounds = {

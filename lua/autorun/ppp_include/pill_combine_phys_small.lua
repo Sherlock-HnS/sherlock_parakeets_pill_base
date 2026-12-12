@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("rollermine", {
     printName = "Rollermine",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/roller.mdl",
@@ -65,6 +66,7 @@ pk_pills.register("rollermine", {
 
 pk_pills.register("cityscanner", {
     printName = "City Scanner",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/Combine_Scanner.mdl",
@@ -100,6 +102,7 @@ pk_pills.register("cityscanner", {
 
 pk_pills.register("manhack", {
     printName = "Manhack",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/manhack.mdl",
@@ -177,6 +180,7 @@ pk_pills.register("manhack", {
 
 pk_pills.register("clawscanner", {
     printName = "Claw Scanner",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/Shield_Scanner.mdl",
@@ -250,6 +254,7 @@ pk_pills.register("clawscanner", {
 
 pk_pills.register("cturret", {
     printName = "Combine Turret",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/combine_turrets/floor_turret.mdl",
@@ -321,6 +326,7 @@ pk_pills.register("cturret", {
 
 pk_pills.register("mortar_synth", {
     printName = "Mortar Synth",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/mortarsynth.mdl",

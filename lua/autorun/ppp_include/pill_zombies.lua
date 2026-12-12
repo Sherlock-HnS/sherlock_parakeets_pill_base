@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("zombie", {
     printName = "Zombie",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_zombie",
     crab = "headcrab",
     type = "ply",
@@ -89,6 +90,7 @@ pk_pills.register("zombie", {
 
 pk_pills.register("zombie_poison", {
     parent = "zombie",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Poison Zombie",
     crab = "headcrab_poison",
     model = "models/Zombie/Poison.mdl",
@@ -137,6 +139,7 @@ pk_pills.register("zombie_poison", {
 
 pk_pills.register("zombie_fast", {
     parent = "zombie",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Fast Zombie",
     crab = "headcrab_fast",
     model = "models/Zombie/fast.mdl",
@@ -242,6 +245,7 @@ pk_pills.register("zombie_fast", {
 
 pk_pills.register("zombie_torso", {
     parent = "zombie",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Zombie Torso",
     model = "models/Zombie/classic_torso.mdl",
     default_rp_cost = 6500,
@@ -267,6 +271,7 @@ pk_pills.register("zombie_torso", {
 
 pk_pills.register("zombie_torso_fast", {
     parent = "zombie_torso",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Fast Zombie Torso",
     model = "models/zombie/fast_torso.mdl",
     default_rp_cost = 8500,

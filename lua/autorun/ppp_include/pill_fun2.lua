@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("giraffe", {
     printName = "Giraffe",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/mossman.mdl",
@@ -41,6 +42,7 @@ pk_pills.register("giraffe", {
 
 pk_pills.register("hula", {
     printName = "Hula",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/props_lab/huladoll.mdl",
@@ -73,6 +75,7 @@ pk_pills.register("hula", {
 
 pk_pills.register("wheelbarrow", {
     printName = "Wheelbarrow",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/props_junk/Wheebarrow01a.mdl",
@@ -89,6 +92,7 @@ pk_pills.register("wheelbarrow", {
 
 pk_pills.register("goover", {
     printName = "Goover",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     default_rp_cost = 800,
@@ -111,6 +115,7 @@ pk_pills.register("goover", {
 
 pk_pills.register("baby", {
     printName = "Baby",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/props_c17/doll01.mdl",
@@ -129,6 +134,7 @@ pk_pills.register("baby", {
 
 pk_pills.register("facepunch", {
     printName = "Facepunch",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     camera = {
@@ -162,6 +168,7 @@ pk_pills.register("facepunch", {
 
 pk_pills.register("rpg", {
     printName = "RPG",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     default_rp_cost = 5000,
@@ -195,6 +202,7 @@ pk_pills.register("rpg", {
 
 pk_pills.register("rocket", {
     parent = "rpg",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Rocket",
     default_rp_cost = 10000,
     model = false,
@@ -244,6 +252,7 @@ pk_pills.register("rocket", {
 
 pk_pills.register("rocket2", {
     parent = "rocket",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Super Rocket",
     default_rp_cost = 20000,
     model = "models/props_phx/rocket1.mdl",
@@ -279,6 +288,7 @@ pk_pills.register("rocket2", {
 
 pk_pills.register("sawblade", {
     printName = "Saw Blade",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     default_rp_cost = 9000,
@@ -312,6 +322,7 @@ pk_pills.register("sawblade", {
 
 pk_pills.register("carousel", {
     printName = "Carousel",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     camera = {
@@ -329,6 +340,7 @@ pk_pills.register("carousel", {
 
 pk_pills.register("chopper", {
     printName = "Chopper",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     camera = {
@@ -346,6 +358,7 @@ pk_pills.register("chopper", {
 
 pk_pills.register("propeller", {
     printName = "Propeller",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     camera = {
@@ -372,6 +385,7 @@ pk_pills.register("propeller", {
 
 pk_pills.register("turbine", {
     printName = "Turbine",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     camera = {
@@ -398,6 +412,7 @@ pk_pills.register("turbine", {
 
 pk_pills.register("dorf", {
     printName = "Dorf",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/Eli.mdl",
@@ -453,6 +468,7 @@ pk_pills.register("dorf", {
 
 pk_pills.register("babyguardian", {
     printName = "Baby Guardian",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     parent = "antlion_guard",
     side = "harmless",
     type = "ply",
@@ -482,6 +498,7 @@ pk_pills.register("babyguardian", {
 
 pk_pills.register("headcrab_jumbo", {
     printName = "Jumbo Crab",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     parent = "headcrab_poison",
     side = "harmless",
     type = "ply",

@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("dog", {
     printName = "Dog",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/dog.mdl",
     default_rp_cost = 10000,
@@ -46,6 +47,7 @@ pk_pills.register("dog", {
 
 pk_pills.register("hero_infiltrator", {
     printName = "The Infiltrator",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/barney.mdl",
     default_rp_cost = 10000,
@@ -162,6 +164,7 @@ pk_pills.register("hero_infiltrator", {
 
 pk_pills.register("hero_monk", {
     printName = "The Monk",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/monk.mdl",
     default_rp_cost = 10000,
@@ -233,6 +236,7 @@ pk_pills.register("hero_monk", {
 
 pk_pills.register("hero_overseer", {
     printName = "The Overseer",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/gman_high.mdl",
     default_rp_cost = 20000,
@@ -336,6 +340,7 @@ pk_pills.register("hero_overseer", {
 
 pk_pills.register("hero_hacker", {
     printName = "The Hacker",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/alyx.mdl",
     default_rp_cost = 10000,
@@ -421,6 +426,7 @@ pk_pills.register("hero_hacker", {
 
 pk_pills.register("hero_physicist", {
     printName = "The Physicist",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/Kleiner.mdl",
     default_rp_cost = 10000,

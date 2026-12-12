@@ -218,6 +218,7 @@ end
 
 pk_pills.register("jake_e", {
     printName = "WE LOVE JAKE",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     model = false,
     options = all_humans,
     parent = "zombie_fast",
@@ -249,6 +250,7 @@ pk_pills.register("jake_e", {
 
 pk_pills.register("jake_k", {
     printName = "JAKE IS THE BEST",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     model = false,
     options = all_humans,
     parent = "antlion",
@@ -317,6 +319,7 @@ pk_pills.register("jake_k", {
 --muteSteps=true
 pk_pills.register("jake_a", {
     printName = "JAKE IS A COOL GUY",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = false,
@@ -388,6 +391,7 @@ pk_pills.register("jake_a", {
 
 pk_pills.register("jake_j", {
     printName = "GIVE US JAKE",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     model = false,
     options = all_humans,
     parent = "bird_pigeon",
@@ -454,6 +458,7 @@ pk_pills.register("jake_j", {
 --muteSteps=true
 pk_pills.register("jake_2", {
     printName = "~ALL HAIL JAKE~",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     parent = "hero_overseer",
     model = false,
     options = all_humans,
@@ -481,6 +486,7 @@ pk_pills.register("jake_2", {
 
 pk_pills.register("jake_car", {
     printName = "~JAKE'S CAR~",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     parent = "wheelbarrow",
     model = false,
     options = function()

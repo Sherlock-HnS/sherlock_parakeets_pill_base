@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("vort", {
     printName = "Vortigaunt",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/vortigaunt.mdl",
     default_rp_cost = 8000,
@@ -84,6 +85,7 @@ pk_pills.register("vort", {
 
 pk_pills.register("vort_slave", {
     parent = "vort",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     printName = "Vortigaunt Slave",
     model = "models/vortigaunt_slave.mdl"

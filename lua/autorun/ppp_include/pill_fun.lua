@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("birdbrainswagtrain", {
     printName = "Bird Brain Swag Train",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     model = "models/props_trainstation/train001.mdl",
@@ -60,6 +61,7 @@ pk_pills.register("birdbrainswagtrain", {
 
 pk_pills.register("landshark", {
     parent = "ichthyosaur",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Landshark",
     default_rp_cost = 50000,
     driveType = "hover",
@@ -71,6 +73,7 @@ pk_pills.register("landshark", {
 
 pk_pills.register("turbobird", {
     parent = "bird_seagull",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Turbobird",
     default_rp_cost = 50000,
     side = "wild",
@@ -138,6 +141,7 @@ pk_pills.register("turbobird", {
 
 pk_pills.register("melon", {
     printName = "Melon",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "phys",
     side = "harmless",
     model = "models/props_junk/watermelon01.mdl",
@@ -162,6 +166,7 @@ pk_pills.register("melon", {
 
 pk_pills.register("haxman", {
     printName = "Dr. Hax",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     side = "wild",
     model = "models/breen.mdl",
@@ -214,6 +219,7 @@ pk_pills.register("haxman", {
 
 pk_pills.register("crate", {
     printName = "Crate",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/props_junk/wood_crate001a.mdl",
@@ -224,6 +230,7 @@ pk_pills.register("crate", {
 
 pk_pills.register("lamp", {
     printName = "Lamp",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/props_interiors/Furniture_Lamp01a.mdl",
@@ -234,6 +241,7 @@ pk_pills.register("lamp", {
 
 pk_pills.register("cactus", {
     printName = "Cactus",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/props_lab/cactus.mdl",
@@ -244,6 +252,7 @@ pk_pills.register("cactus", {
 
 pk_pills.register("cone", {
     printName = "Traffic Cone",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/props_junk/TrafficCone001a.mdl",
@@ -254,6 +263,7 @@ pk_pills.register("cone", {
 
 pk_pills.register("phantom", {
     printName = "Phantom",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/Gibs/HGIBS.mdl",
@@ -313,6 +323,7 @@ pk_pills.register("phantom", {
 
 pk_pills.register("steelball", {
     printName = "Ball of Steel",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/hunter/misc/sphere375x375.mdl",
@@ -334,6 +345,7 @@ pk_pills.register("steelball", {
 
 pk_pills.register("doggie", {
     printName = "Doggie",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/balloons/balloon_dog.mdl",
@@ -355,6 +367,7 @@ pk_pills.register("doggie", {
 
 pk_pills.register("skeeter", {
     printName = "Skeeter",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/odessa.mdl",
@@ -400,6 +413,7 @@ pk_pills.register("skeeter", {
 
 pk_pills.register("doge", {
     printName = "Doge",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     sphericalPhysics = 20,

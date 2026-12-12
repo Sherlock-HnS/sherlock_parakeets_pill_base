@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("ichthyosaur", {
     printName = "Ichthyosaur",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "phys",
     model = "models/Ichthyosaur.mdl",
@@ -78,6 +79,7 @@ pk_pills.register("ichthyosaur", {
 
 pk_pills.register("barnacle", {
     printName = "Barnacle",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "phys",
     model = "models/barnacle.mdl",

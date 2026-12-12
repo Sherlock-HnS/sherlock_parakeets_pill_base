@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("citizen_m", {
     printName = "Male Citizen",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     voxSet = "citm",
     default_rp_cost = 600,
@@ -106,6 +107,7 @@ pk_pills.register("citizen_m", {
 
 pk_pills.register("refugee_m", {
     parent = "citizen_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Male Refugee",
     default_rp_cost = 4000,
     options = function()
@@ -147,6 +149,7 @@ pk_pills.register("refugee_m", {
 
 pk_pills.register("rebel_m", {
     parent = "citizen_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Male Rebel",
     drops = {"item_ammo_pistol", "item_ammo_smg1", "item_ammo_ar2", "item_box_buckshot"},
     default_rp_cost = 5000,
@@ -190,6 +193,7 @@ pk_pills.register("rebel_m", {
 
 pk_pills.register("medic_m", {
     parent = "citizen_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Male Medic",
     drops = {"item_healthkit"},
     default_rp_cost = 6000,
@@ -232,6 +236,7 @@ pk_pills.register("medic_m", {
 
 pk_pills.register("citizen_f", {
     parent = "citizen_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Female Citizen",
     voxSet = "citf",
     options = function()
@@ -260,6 +265,7 @@ pk_pills.register("citizen_f", {
 
 pk_pills.register("refugee_f", {
     parent = "refugee_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Female Refugee",
     voxSet = "citf",
     options = function()
@@ -288,6 +294,7 @@ pk_pills.register("refugee_f", {
 
 pk_pills.register("rebel_f", {
     parent = "rebel_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Female Rebel",
     voxSet = "citf",
     options = function()
@@ -316,6 +323,7 @@ pk_pills.register("rebel_f", {
 
 pk_pills.register("medic_f", {
     parent = "medic_m",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Female Medic",
     voxSet = "citf",
     options = function()

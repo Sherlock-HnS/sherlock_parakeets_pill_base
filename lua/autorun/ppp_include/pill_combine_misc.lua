@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("stalker", {
     printName = "Stalker",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/stalker.mdl",
     default_rp_cost = 8000,
@@ -66,6 +67,7 @@ pk_pills.register("stalker", {
 
 pk_pills.register("crab_synth", {
     printName = "Crab Synth",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "ply",
     model = "models/Synth.mdl",

@@ -3,6 +3,7 @@ local combineMdls = {"models/combine_soldier.mdl", "models/combine_soldier_priso
 
 pk_pills.register("headcrab", {
     printName = "Headcrab",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_zombie",
     zombie = "zombie",
     type = "ply",
@@ -134,6 +135,7 @@ pk_pills.register("headcrab", {
 
 pk_pills.register("headcrab_fast", {
     parent = "headcrab",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Fast Headcrab",
     zombie = "zombie_fast",
     type = "ply",
@@ -153,6 +155,7 @@ pk_pills.register("headcrab_fast", {
 
 pk_pills.register("headcrab_poison", {
     parent = "headcrab",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Poison Headcrab",
     zombie = "zombie_poison",
     type = "ply",

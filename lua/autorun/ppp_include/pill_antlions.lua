@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("antlion", {
     printName = "Antlion",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_antlion",
     type = "ply",
     model = "models/antlion.mdl",
@@ -114,6 +115,7 @@ pk_pills.register("antlion", {
 
 pk_pills.register("antlion_guard", {
     printName = "Antlion Guard",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     type = "ply",
     model = "models/antlion_guard.mdl",
     default_rp_cost = 10000,

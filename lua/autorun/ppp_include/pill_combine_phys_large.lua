@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("hunter_chopper", {
     printName = "Hunter-Chopper",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/Combine_Helicopter.mdl",
@@ -78,6 +79,7 @@ pk_pills.register("hunter_chopper", {
 
 pk_pills.register("gunship", {
     printName = "Combine Gunship",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/gunship.mdl",
@@ -178,6 +180,7 @@ pk_pills.register("gunship", {
 
 pk_pills.register("dropship", {
     printName = "Combine Dropship",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/Combine_dropship.mdl",
@@ -299,6 +302,7 @@ pk_pills.register("dropship", {
 
 pk_pills.register("advisor", {
     printName = "Advisor",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/advisor.mdl",
@@ -381,6 +385,7 @@ pk_pills.register("advisor", {
 
 pk_pills.register("strider", {
     printName = "Strider",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "hl_combine",
     type = "phys",
     model = "models/combine_strider.mdl",

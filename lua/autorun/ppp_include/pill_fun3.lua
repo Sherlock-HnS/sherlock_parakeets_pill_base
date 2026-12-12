@@ -2,6 +2,7 @@ AddCSLuaFile()
 
 pk_pills.register("parakeet", {
     parent = "bird_pigeon",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     printName = "Parakeet",
     visColorRandom = true,
     reload = function(ply, ent)
@@ -99,6 +100,7 @@ local dragon_attacks = {
 
 pk_pills.register("dagent", {
     printName = "Dragon Agent",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "wild",
     type = "ply",
     default_rp_cost = 20000,
@@ -143,6 +145,7 @@ pk_pills.register("dagent", {
 
 pk_pills.register("dingus", {
     printName = "Dingus",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     default_rp_cost = 1000,
@@ -215,6 +218,7 @@ pk_pills.register("dingus", {
 
 pk_pills.register("error", {
     printName = "ERROR",
+    hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
     side = "harmless",
     type = "ply",
     model = "models/error.mdl",
@@ -236,6 +240,7 @@ pk_pills.register("error", {
 --[[
 pk_pills.register("chicken",{
 	printName="Chicken",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	side="harmless",
 	type="ply",
 	model="models/chicken/chicken.mdl",
@@ -268,6 +273,7 @@ pk_pills.register("chicken",{
 
 pk_pills.register("turbochicken",{
 	printName="Fubar's Little Helper",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	parent="chicken",
 	attachments={"models/antlers/antlers.mdl"},
 	default_rp_cost=8000,
