@@ -377,6 +377,92 @@ function getMappedEnt(ply)
     return ply.pk_pill_ent
 end
 
+-- ===== Registro de costumes / cache de buscas (desempenho) =====
+-- Vários addons de pill faziam ents.FindByClass("pill_ent_costume") ou
+-- ents.FindByModel(...) em Think / PostDrawTranslucentRenderables, ou seja,
+-- uma varredura de todas as entidades por frame (e por passe de render).
+-- Use as funções abaixo no lugar:
+--   for _, ent in ipairs(pk_pills.getCostumes()) do ... end
+--   for _, ent in ipairs(pk_pills.findByModelCached(model)) do ... end
+-- Nada aqui aloca por chamada: a lista só é refeita quando um costume entra/sai.
+local costumeSet, costumeList, costumeDirty = {}, {}, false
+
+function registerCostume(ent)
+    if not costumeSet[ent] then
+        costumeSet[ent] = true
+        costumeDirty = true
+    end
+end
+
+function unregisterCostume(ent)
+    if costumeSet[ent] then
+        costumeSet[ent] = nil
+        costumeDirty = true
+    end
+end
+
+--- Lista (array) dos pill_ent_costume válidos. NÃO modifique o array retornado.
+function getCostumes()
+    if costumeDirty then
+        costumeDirty = false
+        local n = 0
+        for ent in pairs(costumeSet) do
+            if IsValid(ent) then
+                n = n + 1
+                costumeList[n] = ent
+            else
+                costumeSet[ent] = nil
+            end
+        end
+        for i = n + 1, #costumeList do costumeList[i] = nil end
+    end
+    return costumeList
+end
+
+-- Players + NPCs + NextBots vivos para efeitos de wallhack/halo.
+-- Substitui `for _, e in ipairs(ents.GetAll()) do if e:IsPlayer() or e:IsNPC() or e:IsNextBot() ...`:
+-- os players vêm de player.GetAll() e a varredura de NPCs/NextBots roda no máx. 1x/s para todos os addons.
+-- A lista é montada uma vez por frame/tick. NÃO modifique o array retornado.
+local livingList, livingStamp, npcList, npcNext = {}, -1, {}, 0
+
+function getLivingEnts()
+    local stamp = CLIENT and FrameNumber() or engine.TickCount()
+    if stamp == livingStamp then return livingList end
+    livingStamp = stamp
+
+    local now = CurTime()
+    if now >= npcNext then
+        npcNext = now + 1
+        npcList = {}
+        for _, e in ipairs(ents.GetAll()) do
+            if e:IsNPC() or (e.IsNextBot and e:IsNextBot()) then npcList[#npcList + 1] = e end
+        end
+    end
+
+    local n = 0
+    for _, p in ipairs(player.GetAll()) do n = n + 1 livingList[n] = p end
+    for i = 1, #npcList do
+        if IsValid(npcList[i]) then n = n + 1 livingList[n] = npcList[i] end
+    end
+    for i = #livingList, n + 1, -1 do livingList[i] = nil end
+    return livingList
+end
+
+local modelCache = {}
+
+--- ents.FindByModel com cache (ttl padrão 0,5 s, compartilhado por todos os addons).
+-- Para desenho/HUD, onde atraso de meio segundo para uma entidade nova é invisível.
+function findByModelCached(model, ttl)
+    local now = CurTime()
+    local c = modelCache[model]
+    if not c or c.expires < now then
+        c = c or {}
+        c.list, c.expires = ents.FindByModel(model), now + (ttl or 0.5)
+        modelCache[model] = c
+    end
+    return c.list
+end
+
 --[[Darkrp shit
 
 	local function init_darkrp()

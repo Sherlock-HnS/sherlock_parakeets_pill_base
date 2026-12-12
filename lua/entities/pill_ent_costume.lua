@@ -12,6 +12,7 @@ function ENT:SetupDataTables()
 end
 
 function ENT:Initialize()
+    pk_pills.registerCostume(self)
     self.formTable = pk_pills.getPillTable(self:GetPillForm())
     local ply = self:GetPillUser()
 
@@ -32,6 +33,10 @@ function ENT:Initialize()
     local duckBy = self.formTable.duckBy or (self.formTable.hull and 0 or 36)
     ply:SetHull(-Vector(hull.x / 2, hull.y / 2, 0), Vector(hull.x / 2, hull.y / 2, hull.z))
     ply:SetHullDuck(-Vector(hull.x / 2, hull.y / 2, 0), Vector(hull.x / 2, hull.y / 2, hull.z - duckBy or 0))
+    -- Hitbox API do Sherlock HnS: aplica o hull configurado (hull = true) por cima do hull base.
+    if SERVER and SherlockHNS and SherlockHNS.Hitbox and SherlockHNS.Hitbox.ApplyHull then
+        SherlockHNS.Hitbox.ApplyHull(ply, self.formTable)
+    end
     ply:SetRenderMode(RENDERMODE_NONE)
     --Do this so weapon equips are not blocked
     pk_pills.mapEnt(ply, nil)
@@ -249,6 +254,7 @@ function ENT:Initialize()
 end
 
 function ENT:OnRemove()
+    pk_pills.unregisterCostume(self)
     local ply = self:GetPillUser()
 
     if SERVER then
